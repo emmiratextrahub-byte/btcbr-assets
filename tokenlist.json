@@ -1,0 +1,13 @@
+{
+  "name": "BTCBR Token List",
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0x8cecfb2877f767ab83b6193023b4f5effd12f262",
+      "symbol": "btcbr",
+      "name": "Bitcoin br",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/emmiratextrahub-byte/btcbr-assets/main/btcbr.png"
+    }
+  ]
+}
